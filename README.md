@@ -42,7 +42,6 @@ Since this was a self-initiated project, the analytical questions and project sc
 | Microsoft Power BI | Dashboard development and data visualization |
 | Power Query | Data cleaning and transformation |
 | DAX | Calculated measures and KPI development |
-| Excel | Dataset handling |
 
 ## Dashboard Overview
 
